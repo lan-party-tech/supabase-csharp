@@ -2533,6 +2533,12 @@ references:
   isSpec: "True"
   fullName: Supabase.Gotrue.Client.SetPersistence
   nameWithType: Client.SetPersistence
+- uid: Supabase.Gotrue.Client.SetSession(Supabase.Gotrue.Session)
+  name: SetSession(Session)
+  href: api/Supabase.Gotrue.Client.html#Supabase_Gotrue_Client_SetSession_Supabase_Gotrue_Session_
+  commentId: M:Supabase.Gotrue.Client.SetSession(Supabase.Gotrue.Session)
+  fullName: Supabase.Gotrue.Client.SetSession(Supabase.Gotrue.Session)
+  nameWithType: Client.SetSession(Session)
 - uid: Supabase.Gotrue.Client.SetSession(System.String,System.String,System.Boolean)
   name: SetSession(string, string, bool)
   href: api/Supabase.Gotrue.Client.html#Supabase_Gotrue_Client_SetSession_System_String_System_String_System_Boolean_
@@ -5309,6 +5315,14 @@ references:
   fullName.vb: Supabase.Gotrue.Interfaces.IGotrueClient(Of TUser, TSession).SetSession(String, String, Boolean)
   nameWithType: IGotrueClient<TUser, TSession>.SetSession(string, string, bool)
   nameWithType.vb: IGotrueClient(Of TUser, TSession).SetSession(String, String, Boolean)
+- uid: Supabase.Gotrue.Interfaces.IGotrueClient`2.SetSession(`1)
+  name: SetSession(TSession)
+  href: api/Supabase.Gotrue.Interfaces.IGotrueClient-2.html#Supabase_Gotrue_Interfaces_IGotrueClient_2_SetSession__1_
+  commentId: M:Supabase.Gotrue.Interfaces.IGotrueClient`2.SetSession(`1)
+  fullName: Supabase.Gotrue.Interfaces.IGotrueClient<TUser, TSession>.SetSession(TSession)
+  fullName.vb: Supabase.Gotrue.Interfaces.IGotrueClient(Of TUser, TSession).SetSession(TSession)
+  nameWithType: IGotrueClient<TUser, TSession>.SetSession(TSession)
+  nameWithType.vb: IGotrueClient(Of TUser, TSession).SetSession(TSession)
 - uid: Supabase.Gotrue.Interfaces.IGotrueClient`2.SetSession*
   name: SetSession
   href: api/Supabase.Gotrue.Interfaces.IGotrueClient-2.html#Supabase_Gotrue_Interfaces_IGotrueClient_2_SetSession_
